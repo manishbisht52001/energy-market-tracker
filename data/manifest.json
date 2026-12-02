@@ -1,0 +1,163 @@
+{
+  "as_of": "2026-12-01",
+  "headline": "Brent up 2.9% this week",
+  "summary": "Brent crude is at $92.00 a barrel, down 3.8% on the day and up 2.9% this week. WTI is at $86.33 a barrel, up 4.8% on the day and up 7.7% this week. Brent is trading $5.67 above WTI. Henry Hub natural gas is at $3.511 per MMBtu, up 3.8% on the day and up 10.3% this week. RBOB gasoline is at $2.542 a gallon, up 4.4% on the day and up 5.7% this week. The dollar index is firmer at 104.73, up 0.4% this week, and energy equities (XLE) are at $63.09, up 1.4% on the day and up 5.4% this week. U.S. retail gasoline averages $3.505 a gallon, down 3.8% this week.",
+  "series": [
+    {
+      "id": "brent",
+      "name": "Brent crude",
+      "as_of": "2026-12-01",
+      "last": 92.0,
+      "change_1d_pct": -3.8261,
+      "change_1w_pct": 2.9428,
+      "change_1m_pct": -21.7953,
+      "rows": 512,
+      "source": "Yahoo Finance",
+      "source_symbol": "BZ=F"
+    },
+    {
+      "id": "wti",
+      "name": "WTI crude",
+      "as_of": "2026-12-01",
+      "last": 86.33,
+      "change_1d_pct": 4.7694,
+      "change_1w_pct": 7.6837,
+      "change_1m_pct": -17.0861,
+      "rows": 512,
+      "source": "Yahoo Finance",
+      "source_symbol": "CL=F"
+    },
+    {
+      "id": "hh",
+      "name": "Henry Hub natural gas",
+      "as_of": "2026-12-01",
+      "last": 3.511,
+      "change_1d_pct": 3.7836,
+      "change_1w_pct": 10.2701,
+      "change_1m_pct": 21.1525,
+      "rows": 512,
+      "source": "Yahoo Finance",
+      "source_symbol": "NG=F"
+    },
+    {
+      "id": "rbob",
+      "name": "RBOB gasoline",
+      "as_of": "2026-12-01",
+      "last": 2.5419,
+      "change_1d_pct": 4.4245,
+      "change_1w_pct": 5.6747,
+      "change_1m_pct": -23.2518,
+      "rows": 512,
+      "source": "Yahoo Finance",
+      "source_symbol": "RB=F"
+    },
+    {
+      "id": "heat",
+      "name": "Heating oil",
+      "as_of": "2026-12-01",
+      "last": 3.7507,
+      "change_1d_pct": 2.8773,
+      "change_1w_pct": 1.4388,
+      "change_1m_pct": -21.7055,
+      "rows": 512,
+      "source": "Yahoo Finance",
+      "source_symbol": "HO=F"
+    },
+    {
+      "id": "dxy",
+      "name": "US dollar index",
+      "as_of": "2026-12-01",
+      "last": 104.726,
+      "change_1d_pct": 0.3219,
+      "change_1w_pct": 0.3892,
+      "change_1m_pct": 2.7935,
+      "rows": 512,
+      "source": "Yahoo Finance",
+      "source_symbol": "DX-Y.NYB"
+    },
+    {
+      "id": "xle",
+      "name": "Energy select sector",
+      "as_of": "2026-12-01",
+      "last": 63.09,
+      "change_1d_pct": 1.3983,
+      "change_1w_pct": 5.3783,
+      "change_1m_pct": -9.8972,
+      "rows": 510,
+      "source": "Yahoo Finance",
+      "source_symbol": "XLE"
+    },
+    {
+      "id": "retail_gas",
+      "name": "US retail gasoline",
+      "as_of": "2026-11-30",
+      "last": 3.505,
+      "change_1d_pct": null,
+      "change_1w_pct": -3.7617,
+      "change_1m_pct": -15.6032,
+      "rows": 107,
+      "source": "FRED",
+      "source_symbol": "GASREGW"
+    },
+    {
+      "id": "brent_spot",
+      "name": "Brent spot",
+      "as_of": "2026-11-24",
+      "last": 91.8,
+      "change_1d_pct": 0.6579,
+      "change_1w_pct": -1.2266,
+      "change_1m_pct": -28.3484,
+      "rows": 511,
+      "source": "FRED",
+      "source_symbol": "DCOILBRENTEU"
+    },
+    {
+      "id": "wti_spot",
+      "name": "WTI spot",
+      "as_of": "2026-11-24",
+      "last": 82.24,
+      "change_1d_pct": 1.0071,
+      "change_1w_pct": -8.1425,
+      "change_1m_pct": -21.8622,
+      "rows": 504,
+      "source": "FRED",
+      "source_symbol": "DCOILWTICO"
+    },
+    {
+      "id": "hh_spot",
+      "name": "Henry Hub spot",
+      "as_of": "2026-11-24",
+      "last": 3.3,
+      "change_1d_pct": 0.6098,
+      "change_1w_pct": 6.4516,
+      "change_1m_pct": 30.9524,
+      "rows": 503,
+      "source": "FRED",
+      "source_symbol": "DHHNGSP"
+    },
+    {
+      "id": "diesel",
+      "name": "US diesel",
+      "as_of": "2026-11-30",
+      "last": 5.474,
+      "change_1d_pct": null,
+      "change_1w_pct": -3.8806,
+      "change_1m_pct": -13.0006,
+      "rows": 107,
+      "source": "FRED",
+      "source_symbol": "GASDESW"
+    },
+    {
+      "id": "usd_broad",
+      "name": "Fed broad dollar",
+      "as_of": "2026-11-27",
+      "last": 123.9881,
+      "change_1d_pct": -0.0929,
+      "change_1w_pct": 0.3747,
+      "change_1m_pct": 1.9118,
+      "rows": 507,
+      "source": "FRED",
+      "source_symbol": "DTWEXBGS"
+    }
+  ]
+}

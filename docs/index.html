@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Energy Desk</title>
+  <meta name="description" content="A daily briefing on Brent, WTI, natural gas, products, the dollar, and energy equities.">
+  <meta name="theme-color" content="#12161a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#brief">Skip to the briefing</a>
+  <div class="wrap">
+    <header class="mast">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <div>
+          <p class="kicker">Oil, gas, and the prices around them</p>
+          <h1>The Energy Desk</h1>
+        </div>
+      </div>
+      <div class="mast-meta">
+        <p id="asof">Loading the latest closes…</p>
+        <a href="https://github.com/manishbisht52001/energy-market-tracker">Source</a>
+      </div>
+    </header>
+
+    <section class="brief" id="brief">
+      <p class="eyebrow">Daily briefing</p>
+      <h2 id="headline">Loading…</h2>
+      <p id="summary"></p>
+    </section>
+
+    <section class="quotes" id="quotes" aria-label="Latest prices"></section>
+
+    <section class="panel" aria-labelledby="crude-title">
+      <div class="panel-bar">
+        <div>
+          <h3 id="crude-title">Crude</h3>
+          <p class="note" id="chart-note"></p>
+        </div>
+        <div class="control-stack">
+          <div id="presets" class="seg" role="group" aria-label="Crude chart"></div>
+          <div id="ranges" class="seg" role="group" aria-label="Time range"></div>
+        </div>
+      </div>
+      <div class="chart-box hero">
+        <canvas id="chart"></canvas>
+        <div id="chart-tip" class="tip" role="status"></div>
+      </div>
+      <div id="legend" class="legend"></div>
+    </section>
+
+    <div class="split">
+      <section class="panel" aria-labelledby="gas-title">
+        <div class="panel-bar">
+          <div>
+            <h3 id="gas-title">Natural gas</h3>
+            <p class="note">Front-month Henry Hub. The EIA spot is on the official row: it traded near $31 in January 2026 and would flatten this chart.</p>
+          </div>
+        </div>
+        <div class="chart-box small">
+          <canvas id="gas-chart"></canvas>
+          <div id="gas-tip" class="tip" role="status"></div>
+        </div>
+        <div id="gas-legend" class="legend"></div>
+      </section>
+      <section class="panel" aria-labelledby="products-title">
+        <div class="panel-bar">
+          <div>
+            <h3 id="products-title">Products</h3>
+            <p class="note">RBOB gasoline and heating oil, both in dollars per gallon.</p>
+          </div>
+        </div>
+        <div class="chart-box small">
+          <canvas id="products-chart"></canvas>
+          <div id="products-tip" class="tip" role="status"></div>
+        </div>
+        <div id="products-legend" class="legend"></div>
+      </section>
+    </div>
+
+    <div class="split">
+      <section class="panel" aria-labelledby="spread-title">
+        <div class="panel-bar">
+          <div>
+            <h3 id="spread-title">Brent–WTI spread</h3>
+            <p class="note" id="spread-basis"></p>
+          </div>
+          <p class="spread-last" id="spread-last"></p>
+        </div>
+        <div class="chart-box small">
+          <canvas id="spread-chart"></canvas>
+          <div id="spread-tip" class="tip" role="status"></div>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="macro-title">
+        <div class="panel-bar">
+          <div>
+            <h3 id="macro-title">Dollar and energy stocks</h3>
+            <p class="note">Separate scales. A firmer dollar is often a headwind for oil.</p>
+          </div>
+        </div>
+        <div class="mini-charts">
+          <div>
+            <p class="mini-label" id="dxy-label">Dollar index</p>
+            <div class="chart-box mini">
+              <canvas id="dxy-chart"></canvas>
+              <div id="dxy-tip" class="tip" role="status"></div>
+            </div>
+          </div>
+          <div>
+            <p class="mini-label" id="xle-label">XLE</p>
+            <div class="chart-box mini">
+              <canvas id="xle-chart"></canvas>
+              <div id="xle-tip" class="tip" role="status"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel" aria-labelledby="official-title">
+      <div class="panel-bar">
+        <div>
+          <h3 id="official-title">Official reference</h3>
+          <p class="note">EIA and Federal Reserve series. Spots usually print a few business days late.</p>
+        </div>
+      </div>
+      <div class="official-grid" id="official"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="table-title">
+      <h3 id="table-title">Latest prints</h3>
+      <div class="table-wrap">
+        <table id="prints">
+          <caption class="sr-only">Latest saved closes</caption>
+          <thead>
+            <tr>
+              <th scope="col">Instrument</th>
+              <th scope="col">Last</th>
+              <th scope="col">As of</th>
+              <th scope="col">Day</th>
+              <th scope="col">Week</th>
+              <th scope="col">Month</th>
+              <th scope="col">Source</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="colophon">
+      <p id="methodology"></p>
+      <p>
+        Official spot, retail, diesel, and broad-dollar series are U.S. government data
+        from the Energy Information Administration and the Federal Reserve, read through
+        <a href="https://fred.stlouisfed.org/">FRED</a>.
+        FRED® is a trademark of the Federal Reserve Bank of St. Louis. This project is not
+        endorsed by the St. Louis Fed or the EIA.
+        Front-month futures, the ICE dollar index, and XLE are read from
+        <a href="https://finance.yahoo.com/">Yahoo Finance</a> for informational display
+        and remain subject to Yahoo’s terms.
+      </p>
+      <p>
+        Not investment advice. Maintained by
+        <a href="https://x.com/CipherExplains">@CipherExplains</a>.
+        <a href="https://github.com/manishbisht52001/energy-market-tracker">Fork the tracker</a>
+        to follow your own symbols.
+      </p>
+    </footer>
+  </div>
+  <noscript>This dashboard needs JavaScript to draw the charts. The briefing is generated in the repository as data/summary.txt.</noscript>
+  <script src="app.js"></script>
+</body>
+</html>

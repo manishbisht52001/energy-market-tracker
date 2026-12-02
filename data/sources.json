@@ -1,0 +1,54 @@
+{
+  "brent": {
+    "kind": "yahoo",
+    "symbol": "BZ=F"
+  },
+  "brent_spot": {
+    "kind": "fred",
+    "symbol": "DCOILBRENTEU"
+  },
+  "diesel": {
+    "kind": "fred",
+    "symbol": "GASDESW"
+  },
+  "dxy": {
+    "kind": "yahoo",
+    "symbol": "DX-Y.NYB"
+  },
+  "heat": {
+    "kind": "yahoo",
+    "symbol": "HO=F"
+  },
+  "hh": {
+    "kind": "yahoo",
+    "symbol": "NG=F"
+  },
+  "hh_spot": {
+    "kind": "fred",
+    "symbol": "DHHNGSP"
+  },
+  "rbob": {
+    "kind": "yahoo",
+    "symbol": "RB=F"
+  },
+  "retail_gas": {
+    "kind": "fred",
+    "symbol": "GASREGW"
+  },
+  "usd_broad": {
+    "kind": "fred",
+    "symbol": "DTWEXBGS"
+  },
+  "wti": {
+    "kind": "yahoo",
+    "symbol": "CL=F"
+  },
+  "wti_spot": {
+    "kind": "fred",
+    "symbol": "DCOILWTICO"
+  },
+  "xle": {
+    "kind": "yahoo",
+    "symbol": "XLE"
+  }
+}
