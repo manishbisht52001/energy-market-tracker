@@ -1,0 +1,4 @@
+# Runtime uses the Python 3.11+ standard library only.
+# There are no third-party packages to install to fetch data or build the dashboard.
+#
+# Tests and lint live in requirements-dev.txt.
