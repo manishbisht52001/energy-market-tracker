@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-10",
-  "headline": "Brent down 2.9% this week",
-  "summary": "Brent crude is at $90.27 a barrel, up 0.6% on the day and down 2.9% this week. WTI is at $82.46 a barrel, up 0.5% on the day and down 2.3% this week. Brent is trading $7.81 above WTI. Henry Hub natural gas is at $3.647 per MMBtu, flat on the day and down 0.3% this week. Heating oil is at $3.384 a gallon, up 0.5% on the day and down 5.7% this week. The dollar index is softer at 104.81, down 0.2% this week, and energy equities (XLE) are at $62.82, up 0.3% on the day and down 1.3% this week. U.S. retail gasoline averages $3.464 a gallon, down 1.2% this week.",
+  "as_of": "2026-12-11",
+  "headline": "Brent down 8.6% this week",
+  "summary": "Brent crude is at $83.76 a barrel, down 7.1% on the day and down 8.6% this week. WTI is at $77.69 a barrel, down 5.2% on the day and down 6.6% this week. Brent is trading $6.07 above WTI. Henry Hub natural gas is at $4.066 per MMBtu, up 2.3% on the day and up 13.4% this week. RBOB gasoline is at $2.402 a gallon, down 3.1% on the day and down 2.5% this week. Heating oil is at $3.304 a gallon, down 1.4% on the day and down 4.5% this week. The dollar index is firmer at 105.14, up 0.2% this week, and energy equities (XLE) are at $61.79, down 1.6% on the day and down 1.7% this week. U.S. retail gasoline averages $3.464 a gallon, down 1.2% this week.",
   "series": [
     {
       "id": "brent",
       "name": "Brent crude",
-      "as_of": "2026-12-10",
-      "last": 90.27,
-      "change_1d_pct": 0.6355,
-      "change_1w_pct": -2.8728,
-      "change_1m_pct": -1.3335,
+      "as_of": "2026-12-11",
+      "last": 83.76,
+      "change_1d_pct": -7.1191,
+      "change_1w_pct": -8.5889,
+      "change_1m_pct": -9.7025,
       "rows": 513,
       "source": "Yahoo Finance",
       "source_symbol": "BZ=F"
@@ -18,11 +18,11 @@
     {
       "id": "wti",
       "name": "WTI crude",
-      "as_of": "2026-12-10",
-      "last": 82.46,
-      "change_1d_pct": 0.5487,
-      "change_1w_pct": -2.2523,
-      "change_1m_pct": -4.1609,
+      "as_of": "2026-12-11",
+      "last": 77.69,
+      "change_1d_pct": -5.152,
+      "change_1w_pct": -6.5664,
+      "change_1m_pct": -10.2161,
       "rows": 513,
       "source": "Yahoo Finance",
       "source_symbol": "CL=F"
@@ -30,11 +30,11 @@
     {
       "id": "hh",
       "name": "Henry Hub natural gas",
-      "as_of": "2026-12-10",
-      "last": 3.647,
-      "change_1d_pct": -0.0274,
-      "change_1w_pct": -0.328,
-      "change_1m_pct": 10.6493,
+      "as_of": "2026-12-11",
+      "last": 4.066,
+      "change_1d_pct": 2.315,
+      "change_1w_pct": 13.4487,
+      "change_1m_pct": 26.4697,
       "rows": 513,
       "source": "Yahoo Finance",
       "source_symbol": "NG=F"
@@ -42,11 +42,11 @@
     {
       "id": "rbob",
       "name": "RBOB gasoline",
-      "as_of": "2026-12-10",
-      "last": 2.4877,
-      "change_1d_pct": -0.0763,
-      "change_1w_pct": -0.9989,
-      "change_1m_pct": -4.642,
+      "as_of": "2026-12-11",
+      "last": 2.4021,
+      "change_1d_pct": -3.0825,
+      "change_1w_pct": -2.528,
+      "change_1m_pct": -7.8773,
       "rows": 513,
       "source": "Yahoo Finance",
       "source_symbol": "RB=F"
@@ -54,11 +54,11 @@
     {
       "id": "heat",
       "name": "Heating oil",
-      "as_of": "2026-12-10",
-      "last": 3.3842,
-      "change_1d_pct": 0.4601,
-      "change_1w_pct": -5.7352,
-      "change_1m_pct": -18.076,
+      "as_of": "2026-12-11",
+      "last": 3.3037,
+      "change_1d_pct": -1.385,
+      "change_1w_pct": -4.5173,
+      "change_1m_pct": -21.5515,
       "rows": 513,
       "source": "Yahoo Finance",
       "source_symbol": "HO=F"
@@ -66,11 +66,11 @@
     {
       "id": "dxy",
       "name": "US dollar index",
-      "as_of": "2026-12-10",
-      "last": 104.806,
-      "change_1d_pct": 0.1491,
-      "change_1w_pct": -0.2228,
-      "change_1m_pct": 2.5198,
+      "as_of": "2026-12-11",
+      "last": 105.137,
+      "change_1d_pct": -0.5044,
+      "change_1w_pct": 0.2259,
+      "change_1m_pct": 2.164,
       "rows": 513,
       "source": "Yahoo Finance",
       "source_symbol": "DX-Y.NYB"
@@ -78,11 +78,11 @@
     {
       "id": "xle",
       "name": "Energy select sector",
-      "as_of": "2026-12-09",
-      "last": 62.82,
-      "change_1d_pct": 0.2553,
-      "change_1w_pct": -1.2885,
-      "change_1m_pct": 1.4207,
+      "as_of": "2026-12-10",
+      "last": 61.79,
+      "change_1d_pct": -1.6396,
+      "change_1w_pct": -1.6553,
+      "change_1m_pct": -0.6751,
       "rows": 510,
       "source": "Yahoo Finance",
       "source_symbol": "XLE"
@@ -107,7 +107,7 @@
       "change_1d_pct": 6.4818,
       "change_1w_pct": 3.1339,
       "change_1m_pct": 11.3479,
-      "rows": 515,
+      "rows": 514,
       "source": "FRED",
       "source_symbol": "DCOILBRENTEU"
     },
@@ -119,7 +119,7 @@
       "change_1d_pct": 0.7538,
       "change_1w_pct": -2.8944,
       "change_1m_pct": -10.7661,
-      "rows": 507,
+      "rows": 506,
       "source": "FRED",
       "source_symbol": "DCOILWTICO"
     },
@@ -131,7 +131,7 @@
       "change_1d_pct": 21.6535,
       "change_1w_pct": -1.5924,
       "change_1m_pct": 18.8462,
-      "rows": 506,
+      "rows": 505,
       "source": "FRED",
       "source_symbol": "DHHNGSP"
     },
@@ -155,7 +155,7 @@
       "change_1d_pct": -0.021,
       "change_1w_pct": 0.4848,
       "change_1m_pct": 2.2829,
-      "rows": 506,
+      "rows": 505,
       "source": "FRED",
       "source_symbol": "DTWEXBGS"
     }
