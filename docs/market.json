@@ -1,8 +1,8 @@
 {
   "name": "The Energy Desk",
-  "as_of": "2026-12-21",
-  "headline": "Brent up 4.3% this week",
-  "summary": "Brent crude is at $88.44 a barrel, down 1.8% on the day and up 4.3% this week. WTI is at $81.49 a barrel, up 0.3% on the day and up 5.1% this week. Brent is trading $6.95 above WTI. Henry Hub natural gas is at $3.524 per MMBtu, down 1.3% on the day and down 10.5% this week. RBOB gasoline is at $2.478 a gallon, up 1.0% on the day and up 6.0% this week. Heating oil is at $3.368 a gallon, up 1.1% on the day and up 6.6% this week. The dollar index is firmer at 106.28, up 0.3% this week, and energy equities (XLE) are at $60.55, up 0.8% on the day and up 3.9% this week. U.S. retail gasoline averages $3.393 a gallon, down 2.0% this week.",
+  "as_of": "2026-12-22",
+  "headline": "Brent up 9.3% this week",
+  "summary": "Brent crude is at $90.91 a barrel, up 0.3% on the day and up 9.3% this week. WTI is at $84.15 a barrel, up 2.7% on the day and up 10.6% this week. Brent is trading $6.76 above WTI. Henry Hub natural gas is at $3.515 per MMBtu, up 0.5% on the day and down 8.7% this week. RBOB gasoline is at $2.496 a gallon, up 1.0% on the day and up 8.0% this week. Heating oil is at $3.413 a gallon, up 2.7% on the day and up 8.9% this week. The dollar index is firmer at 106.18, up 0.4% this week, and energy equities (XLE) are at $60.55, up 0.8% on the day and up 3.9% this week. U.S. retail gasoline averages $3.324 a gallon, down 2.0% this week.",
   "methodology": "Day, week, and month changes use 1, 5, and 21 sessions. Weekly series (U.S. gasoline and diesel) use 1 and 4 prints for the week and the month. Futures are front-month continuous contracts, so a contract roll can create a small jump that is not a move in the physical market. EIA spot and retail series publish with a lag of one to several business days.",
   "series": [
     {
@@ -22,8 +22,8 @@
       "source_symbol": "BZ=F",
       "source_url": "https://finance.yahoo.com/quote/BZ=F",
       "license": "Yahoo Finance terms of use. Stored for informational display.",
-      "as_of": "2026-12-21",
-      "last": 88.44,
+      "as_of": "2026-12-22",
+      "last": 90.91,
       "points": [
         [
           "2024-12-09",
@@ -2071,15 +2071,19 @@
         ],
         [
           "2026-12-21",
-          88.44
+          90.61
+        ],
+        [
+          "2026-12-22",
+          90.91
         ]
       ],
-      "change_1d": -1.58,
-      "change_1d_pct": -1.7552,
-      "change_1w": 3.66,
-      "change_1w_pct": 4.3171,
-      "change_1m": -3.54,
-      "change_1m_pct": -3.8487
+      "change_1d": 0.3,
+      "change_1d_pct": 0.3311,
+      "change_1w": 7.74,
+      "change_1w_pct": 9.3062,
+      "change_1m": -1.66,
+      "change_1m_pct": -1.7932
     },
     {
       "id": "wti",
@@ -2098,8 +2102,8 @@
       "source_symbol": "CL=F",
       "source_url": "https://finance.yahoo.com/quote/CL=F",
       "license": "Yahoo Finance terms of use. Stored for informational display.",
-      "as_of": "2026-12-21",
-      "last": 81.49,
+      "as_of": "2026-12-22",
+      "last": 84.15,
       "points": [
         [
           "2024-12-09",
@@ -4147,15 +4151,19 @@
         ],
         [
           "2026-12-21",
-          81.49
+          81.94
+        ],
+        [
+          "2026-12-22",
+          84.15
         ]
       ],
-      "change_1d": 0.24,
-      "change_1d_pct": 0.2954,
-      "change_1w": 3.97,
-      "change_1w_pct": 5.1213,
-      "change_1m": -1.72,
-      "change_1m_pct": -2.0671
+      "change_1d": 2.21,
+      "change_1d_pct": 2.6971,
+      "change_1w": 8.07,
+      "change_1w_pct": 10.6073,
+      "change_1m": 0.17,
+      "change_1m_pct": 0.2024
     },
     {
       "id": "hh",
@@ -4174,8 +4182,8 @@
       "source_symbol": "NG=F",
       "source_url": "https://finance.yahoo.com/quote/NG=F",
       "license": "Yahoo Finance terms of use. Stored for informational display.",
-      "as_of": "2026-12-21",
-      "last": 3.524,
+      "as_of": "2026-12-22",
+      "last": 3.515,
       "points": [
         [
           "2024-12-09",
@@ -6223,15 +6231,19 @@
         ],
         [
           "2026-12-21",
-          3.524
+          3.499
+        ],
+        [
+          "2026-12-22",
+          3.515
         ]
       ],
-      "change_1d": -0.047,
-      "change_1d_pct": -1.3162,
-      "change_1w": -0.415,
-      "change_1w_pct": -10.5357,
-      "change_1m": 0.256,
-      "change_1m_pct": 7.8335
+      "change_1d": 0.016,
+      "change_1d_pct": 0.4573,
+      "change_1w": -0.337,
+      "change_1w_pct": -8.7487,
+      "change_1m": 0.104,
+      "change_1m_pct": 3.049
     },
     {
       "id": "rbob",
@@ -6250,8 +6262,8 @@
       "source_symbol": "RB=F",
       "source_url": "https://finance.yahoo.com/quote/RB=F",
       "license": "Yahoo Finance terms of use. Stored for informational display.",
-      "as_of": "2026-12-21",
-      "last": 2.4777,
+      "as_of": "2026-12-22",
+      "last": 2.4959,
       "points": [
         [
           "2024-12-09",
@@ -8299,15 +8311,19 @@
         ],
         [
           "2026-12-21",
-          2.4777
+          2.4704
+        ],
+        [
+          "2026-12-22",
+          2.4959
         ]
       ],
-      "change_1d": 0.0251,
-      "change_1d_pct": 1.0234,
-      "change_1w": 0.1404,
-      "change_1w_pct": 6.0069,
-      "change_1m": -0.0174,
-      "change_1m_pct": -0.6974
+      "change_1d": 0.0255,
+      "change_1d_pct": 1.0322,
+      "change_1w": 0.1852,
+      "change_1w_pct": 8.0149,
+      "change_1m": -0.0068,
+      "change_1m_pct": -0.2717
     },
     {
       "id": "heat",
@@ -8326,8 +8342,8 @@
       "source_symbol": "HO=F",
       "source_url": "https://finance.yahoo.com/quote/HO=F",
       "license": "Yahoo Finance terms of use. Stored for informational display.",
-      "as_of": "2026-12-21",
-      "last": 3.368,
+      "as_of": "2026-12-22",
+      "last": 3.413,
       "points": [
         [
           "2024-12-09",
@@ -10375,15 +10391,19 @@
         ],
         [
           "2026-12-21",
-          3.368
+          3.3242
+        ],
+        [
+          "2026-12-22",
+          3.413
         ]
       ],
-      "change_1d": 0.0364,
-      "change_1d_pct": 1.0926,
-      "change_1w": 0.2099,
-      "change_1w_pct": 6.6464,
-      "change_1m": -0.5834,
-      "change_1m_pct": -14.7644
+      "change_1d": 0.0888,
+      "change_1d_pct": 2.6713,
+      "change_1w": 0.2787,
+      "change_1w_pct": 8.8919,
+      "change_1m": -0.5086,
+      "change_1m_pct": -12.9692
     },
     {
       "id": "dxy",
@@ -10402,8 +10422,8 @@
       "source_symbol": "DX-Y.NYB",
       "source_url": "https://finance.yahoo.com/quote/DX-Y.NYB",
       "license": "Yahoo Finance terms of use. Stored for informational display.",
-      "as_of": "2026-12-21",
-      "last": 106.277,
+      "as_of": "2026-12-22",
+      "last": 106.181,
       "points": [
         [
           "2024-12-09",
@@ -12451,15 +12471,19 @@
         ],
         [
           "2026-12-21",
-          106.277
+          106.16
+        ],
+        [
+          "2026-12-22",
+          106.181
         ]
       ],
-      "change_1d": -0.013,
-      "change_1d_pct": -0.0122,
-      "change_1w": 0.357,
-      "change_1w_pct": 0.337,
-      "change_1m": 2.377,
-      "change_1m_pct": 2.2878
+      "change_1d": 0.021,
+      "change_1d_pct": 0.0198,
+      "change_1w": 0.461,
+      "change_1w_pct": 0.4361,
+      "change_1m": 2.371,
+      "change_1m_pct": 2.284
     },
     {
       "id": "xle",
@@ -14546,8 +14570,8 @@
       "source_symbol": "GASREGW",
       "source_url": "https://fred.stlouisfed.org/series/GASREGW",
       "license": "U.S. government data via FRED. Public domain.",
-      "as_of": "2026-12-14",
-      "last": 3.393,
+      "as_of": "2026-12-21",
+      "last": 3.324,
       "points": [
         [
           "2024-12-09",
@@ -14972,14 +14996,18 @@
         [
           "2026-12-14",
           3.393
+        ],
+        [
+          "2026-12-21",
+          3.324
         ]
       ],
       "change_1d": null,
       "change_1d_pct": null,
-      "change_1w": -0.071,
-      "change_1w_pct": -2.0497,
-      "change_1m": -0.412,
-      "change_1m_pct": -10.8279
+      "change_1w": -0.069,
+      "change_1w_pct": -2.0336,
+      "change_1m": -0.318,
+      "change_1m_pct": -8.7315
     },
     {
       "id": "brent_spot",
@@ -21154,8 +21182,8 @@
       "source_symbol": "GASDESW",
       "source_url": "https://fred.stlouisfed.org/series/GASDESW",
       "license": "U.S. government data via FRED. Public domain.",
-      "as_of": "2026-12-14",
-      "last": 5.015,
+      "as_of": "2026-12-21",
+      "last": 4.786,
       "points": [
         [
           "2024-12-09",
@@ -21580,14 +21608,18 @@
         [
           "2026-12-14",
           5.015
+        ],
+        [
+          "2026-12-21",
+          4.786
         ]
       ],
       "change_1d": null,
       "change_1d_pct": null,
-      "change_1w": -0.271,
-      "change_1w_pct": -5.1267,
-      "change_1m": -0.922,
-      "change_1m_pct": -15.5297
+      "change_1w": -0.229,
+      "change_1w_pct": -4.5663,
+      "change_1m": -0.909,
+      "change_1m_pct": -15.9614
     },
     {
       "id": "usd_broad",
@@ -23657,8 +23689,8 @@
     "decimals": 2,
     "color": "#e4b15a",
     "basis": "Front-month Brent minus front-month WTI.",
-    "as_of": "2026-12-21",
-    "last": 6.95,
+    "as_of": "2026-12-22",
+    "last": 6.76,
     "points": [
       [
         "2024-12-09",
@@ -25706,14 +25738,18 @@
       ],
       [
         "2026-12-21",
-        6.95
+        8.67
+      ],
+      [
+        "2026-12-22",
+        6.76
       ]
     ],
-    "change_1d": -1.82,
-    "change_1d_pct": -20.7526,
-    "change_1w": -0.31,
-    "change_1w_pct": -4.27,
-    "change_1m": -1.82,
-    "change_1m_pct": -20.7526
+    "change_1d": -1.91,
+    "change_1d_pct": -22.03,
+    "change_1w": -0.33,
+    "change_1w_pct": -4.6544,
+    "change_1m": -1.83,
+    "change_1m_pct": -21.3038
   }
 }
